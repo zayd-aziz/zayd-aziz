@@ -4,7 +4,7 @@ I'm focused on backend engineering and machine learning.
 
 ## About
 
-I'm a self-taught developer; I'm strongest in **Java**, where I've worked through object-oriented design and built core data structures from scratch. Right now I'm learning **Python** and the fundamentals of **machine learning**, with the goal of working on real backend and ML systems.
+I'm a developer; I've worked through object-oriented design and built core data structures from scratch.
 
 I learn by building — I'd rather implement a concept myself and be able to explain it than just read about it. I'm looking for an AI/ML or backend internship where I can contribute to real projects and keep leveling up.
 
@@ -22,6 +22,4 @@ I learn by building — I'd rather implement a concept myself and be able to exp
 - **Data structures & algorithms** — deepening what I started in Java
 
 ## Connect
-
-- 📄 Resume: [Zayd_Aziz_Resume.pdf](https://github.com/zayd-aziz/zayd-aziz/blob/main/Zayd_Aziz_Resume.pdf)
 - 💼 LinkedIn: [linkedin.com/in/zaydaziz](https://linkedin.com/in/zaydaziz)
