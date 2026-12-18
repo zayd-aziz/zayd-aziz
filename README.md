@@ -1,25 +1,60 @@
 # Hi, I'm Zayd 👋
-
-I'm focused on backend engineering and machine learning.
-
-## About
-
-I'm a developer; I've worked through object-oriented design and built core data structures from scratch.
-
-I learn by building — I'd rather implement a concept myself and be able to explain it than just read about it. I'm looking for an AI/ML or backend internship where I can contribute to real projects and keep leveling up.
-
-## Projects
-
-**[29projects](https://github.com/zayd-aziz/29projects)** — A self-directed Java portfolio of 29 programs covering the core of object-oriented programming: encapsulation, inheritance, polymorphism, data structures built from scratch, exception handling, and recursion. Each project is small, focused, and something I can walk through and explain.
-
-*More projects coming as I move into Python and ML — this section will grow.*
-
-## What I'm Learning
-
-- **Python** — moving from Java fundamentals into Python syntax, idioms, and standard library
-- **Machine learning** — core concepts: how models train, supervised learning, evaluation
-- **Backend basics** — APIs, data modeling, and how services fit together
-- **Data structures & algorithms** — deepening what I started in Java
-
-## Connect
-- 💼 LinkedIn: [linkedin.com/in/zaydaziz](https://linkedin.com/in/zaydaziz)
+ 
+** Python developer building and shipping full-stack and AI-powered software.**
+ 
+I like taking a real problem, building a solution, and getting it live where people can use it. Two of my projects are running in production today. I'm strongest in Java, and I'm building depth in Python, backend engineering, and machine learning.
+ 
+🔎 **Open to AI/ML and backend internships.**
+ 
+---
+ 
+## 🚀 Featured projects
+ 
+### [College Compass](https://collegecompassplanner.com): college search and application tracker
+Picking colleges means juggling a dozen tabs and spreadsheets. College Compass puts search, comparison, and application tracking in one place, built on federal data for 1,900+ colleges, with no account required.
+ 
+- Search and filter by state, cost, major, admission rate, and campus setting
+- Build a Safety / Match / Reach list and compare schools side by side
+- Track application tasks and deadlines for each school
+- Designed, built, and shipped solo
+ 
+**Stack:** Next.js · React · TypeScript · PostgreSQL · Tailwind CSS
+**Status:** Live in production · [Case study](https://zayd-aziz.com/projects/compass.html)
+ 
+### [Jira Delivery Insights](https://github.com/zayd-aziz/jira-delivery-insights): AI delivery reporting API
+A Python service that pulls issues from Jira Cloud, computes delivery metrics, and uses Claude to turn the numbers into a plain-English status report.
+ 
+- REST API secured with an API key
+- Automated tests that run in CI on every pull request
+- Containerized with Docker and deployed to the cloud
+ 
+**Stack:** Python · FastAPI · Anthropic API · Jira REST API · Docker · GitHub Actions
+**Status:** Live in production · [API docs](https://jira-delivery-insights.onrender.com/docs) · [Case study](https://zayd-aziz.com/projects/jira-insights.html)
+ 
+### [29 Projects](https://github.com/zayd-aziz/29projects): Java fundamentals, built one program at a time
+A self-directed series of 29 small Java programs covering object-oriented programming, data structures, exception handling, and recursion.
+ 
+---
+ 
+## 🛠️ Tools I build with
+ 
+| Area | Tools |
+| --- | --- |
+| Languages | Java, Python, TypeScript/JavaScript, SQL, Swift |
+| Web | React, Next.js, Tailwind CSS, FastAPI |
+| Data and AI | PostgreSQL, Anthropic API |
+| Shipping | Git and GitHub, Docker, GitHub Actions |
+ 
+## 🌱 Currently learning
+ 
+- Machine learning fundamentals
+- Data structures and algorithms
+- Backend design: APIs, testing, and deployment
+ 
+## 📫 Let's connect
+ 
+- 🌐 Portfolio: [zayd-aziz.com](https://zayd-aziz.com)
+- 💼 LinkedIn: [linkedin.com/in/zaydaziz](https://www.linkedin.com/in/zaydaziz)
+- 📄 Résumé: [zayd-aziz.com/resume.html](https://zayd-aziz.com/resume.html)
+- ✉️ Contact: [zayd-aziz.com/contact.html](https://zayd-aziz.com/contact.html)
+ 
